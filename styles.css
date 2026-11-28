@@ -1,7 +1,21 @@
 @font-face {
   font-family: "TT Hoves Pro Trial";
-  src: local("TT Hoves Pro Trial Medium"), local("TT Hoves Pro Trial");
-  font-weight: 400 700;
+  src: local("TT Hoves Pro Trial Regular"), local("TT Hoves Pro Trial");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TT Hoves Pro Trial";
+  src: local("TT Hoves Pro Trial Medium");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TT Hoves Pro Trial";
+  src: local("TT Hoves Pro Trial DemiBold");
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -64,15 +78,25 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; -webkit-tap-
 .section-heading span { font-size: 20px; line-height: 20px; font-weight: 600; letter-spacing: -.2px; }
 .section-heading img { width: 16px; height: 16px; }
 .workout-card { width: 100%; min-height: 68px; padding: 12px; display: flex; align-items: center; gap: 12px; background: #f6f7fc; border-radius: 16px; text-align: left; }
-.workout-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.workout-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
 .workout-copy strong { font-size: 16px; line-height: 16px; font-weight: 600; white-space: nowrap; }
+.workout-meta-group { display: flex; flex-direction: column; gap: 2px; }
 .workout-meta { display: flex; align-items: center; gap: 4px; color: #919191; font-size: 12px; line-height: 16px; }
 .workout-meta img { width: 16px; height: 16px; flex: none; }
-.activity-icon { width: 44px; height: 44px; flex: none; }
-.kit-button { width: 343px; min-height: 44px; padding: 12px 10px; border-radius: 12px; font-size: 16px; line-height: 20px; font-weight: 500; text-align: center; }
-.primary-button { color: #fff; background: #e21b14; border-radius: 16px; }
-.secondary-button { color: #e21b14; background: #fff; border: 1px solid #e21b14; }
-.workload-card { width: 375px; min-height: 88px; padding: 16px; display: flex; justify-content: space-between; align-items: center; border-radius: 24px; background: #fff; text-align: left; }
+.activity-icon { position: relative; display: block; width: 44px; height: 44px; flex: none; }
+.activity-icon > img { position: absolute; max-width: none; }
+.activity-layer-back { left: 4.4px; top: 4.4px; width: 30.8px; height: 27.867px; }
+.activity-layer-front { left: 8.8px; top: 10.27px; width: 30.8px; height: 29.333px; }
+.activity-symbol-frame { position: absolute; left: calc(50% + 2.2px); top: 16px; width: 18px; height: 18px; transform: translateX(-50%); }
+.activity-symbol-outer { position: absolute; left: -1.8px; top: -1.8px; width: 21.175px; height: 21.175px; display: flex; align-items: center; justify-content: center; }
+.activity-symbol-rotated { position: relative; width: 19.636px; height: 10.309px; flex: none; transform: rotate(-45deg); }
+.activity-symbol-rotated img { position: absolute; max-width: none; height: 10.309px; }
+.activity-symbol-left { left: 0; top: 0; width: 7.596px; }
+.activity-symbol-middle { left: 7.59px; top: 0; width: 4.089px; }
+.activity-symbol-right { left: 11.68px; top: -0.01px; width: 7.953px; }
+.kit-button { width: 343px; min-height: 44px; padding: 12px 10px; border-radius: 16px; font-size: 16px; line-height: 20px; font-weight: 500; text-align: center; }
+.primary-button { color: #fff; background: #e21b14; }
+.workload-card { width: 375px; padding: 16px; display: flex; justify-content: space-between; align-items: center; border-radius: 24px; background: #fff; text-align: left; }
 .workload-copy { display: flex; flex-direction: column; gap: 6px; }
 .workload-copy strong { font-size: 20px; line-height: 20px; letter-spacing: -.2px; font-weight: 600; white-space: nowrap; }
 .workload-copy span { font-size: 14px; line-height: 16px; }
@@ -96,17 +120,21 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; -webkit-tap-
 .quick-action-caption { color: #919191; font-size: 10px; line-height: 12px; }
 
 .tabbar { position: absolute; bottom: 0; left: 0; width: 375px; height: 76px; padding: 8px 16px 32px; background: #fff; display: flex; align-items: center; justify-content: space-between; z-index: 5; }
-.tab { width: 60px; height: 26px; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 4px; background: transparent; color: #919191; }
+.tab { width: 60px; height: 36px; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 4px; background: transparent; color: #919191; }
 .tab > img, .activity-tab-icon { width: 20px; height: 20px; object-fit: contain; }
 .tab > img { padding: 2px; }
-.tab span:last-child { font-size: 10px; line-height: 12px; font-weight: 500; white-space: nowrap; }
+.tab[data-route="Главная"] > img { padding: 0; }
+.tab > span:last-child { font-size: 10px; line-height: 12px; font-weight: 500; white-space: nowrap; }
 .tab.active { color: #e21b14; }
 .tab.active > img { filter: none; }
-.activity-tab-icon { display: block; position: relative; }
-.activity-tab-icon img { position: absolute; width: 10px; height: 10px; transform: rotate(-45deg); }
-.activity-tab-icon img:first-child { left: 11px; top: 5px; width: 9px; }
-.activity-tab-icon img:nth-child(2) { left: 7px; top: 5px; width: 5px; }
-.activity-tab-icon img:nth-child(3) { left: 2px; top: 5px; width: 9px; }
+.activity-tab-icon { display: block; position: relative; flex: none; }
+.activity-tab-center { position: absolute; left: 1.5px; top: 1.5px; width: 17px; height: 17px; }
+.activity-tab-frame { position: absolute; left: -1.7px; top: -1.7px; width: 19.998px; height: 19.998px; display: flex; align-items: center; justify-content: center; }
+.activity-tab-symbol { position: relative; width: 18.545px; height: 9.736px; flex: none; transform: rotate(-45deg); }
+.activity-tab-symbol img { position: absolute; max-width: none; height: 9.736px; }
+.activity-tab-symbol-left { left: 0; top: 0; width: 7.174px; }
+.activity-tab-symbol-middle { left: 7.17px; top: 0; width: 3.862px; }
+.activity-tab-symbol-right { left: 11.02px; top: -0.01px; width: 7.511px; }
 
 .route-layer { position: absolute; inset: 0; z-index: 10; background: #f6f7fc; }
 .route-header { position: relative; height: 104px; padding-top: 56px; display: flex; align-items: center; justify-content: center; background: #fff; }
