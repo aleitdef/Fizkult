@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="11.52" height="11.5201" viewBox="0 0 11.52 11.5201" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 2147237715">
+<circle id="Ellipse 203194384" cx="5.76281" cy="2.88" r="2.34" stroke-width="1.08" stroke="#919191"/>
+<mask id="stroke0_0_327" fill="white">
+<path d="M11.52 9.0001C11.52 10.3919 8.94116 11.5201 5.76 11.5201C2.57884 11.5201 0 10.3919 0 9.0001C0 7.60834 2.57884 6.4801 5.76 6.4801C8.94116 6.4801 11.52 7.60834 11.52 9.0001Z"/>
+</mask>
+<ellipse id="Ellipse 203194385" cx="5.76" cy="9.0001" rx="5.76" ry="2.52" stroke-width="2.16" stroke="#919191" mask="url(#stroke0_0_327)"/>
+</g>
+</svg>
