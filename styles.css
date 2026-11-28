@@ -83,6 +83,7 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; -webkit-tap-
 .workout-meta-group { display: flex; flex-direction: column; gap: 2px; }
 .workout-meta { display: flex; align-items: center; gap: 4px; color: #919191; font-size: 12px; line-height: 16px; }
 .workout-meta img { width: 16px; height: 16px; flex: none; }
+.workout-meta img[src$="df3ea.svg"] { width: 11.52px; height: 11.52px; margin: 2.24px; }
 .activity-icon { position: relative; display: block; width: 44px; height: 44px; flex: none; }
 .activity-icon > img { position: absolute; max-width: none; }
 .activity-layer-back { left: 4.4px; top: 4.4px; width: 30.8px; height: 27.867px; }
