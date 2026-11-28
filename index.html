@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#f6f7fc" />
     <title>Физкульт — Главная</title>
-    <link rel="stylesheet" href="./styles.css?v=5" />
+    <link rel="stylesheet" href="./styles.css?v=6" />
   </head>
   <body>
     <div class="viewport">
@@ -25,10 +25,10 @@
             <div class="hero-copy">
               <div class="hero-main">
                 <div class="hero-title-group">
-                  <h1>Тыквенная вечеринка для детей</h1>
+                  <h1>Тыквенная вечеринка для&nbsp;детей</h1>
                   <p>30–31 октября</p>
                 </div>
-                <button class="hero-cta" data-route="Событие">Подробнее</button>
+                <button class="hero-cta" data-component="Button/SecondaryLight" data-route="Событие">Подробнее</button>
               </div>
               <div class="hero-pagination" aria-label="Слайды события">
                 <button aria-label="Слайд 1"></button><button aria-label="Слайд 2"></button><button aria-label="Слайд 3"></button><button class="active" aria-label="Слайд 4"></button><button aria-label="Слайд 5"></button><button aria-label="Слайд 6"></button><button aria-label="Слайд 7"></button>
@@ -38,25 +38,25 @@
 
           <section class="home-content" aria-label="Главная информация">
             <div class="kit-card smartwatch-wrap">
-              <button class="smartwatch-status" data-route="Подключённые устройства">
+              <button class="smartwatch-status" data-component="SmartwatchStatus" data-route="Подключённые устройства">
                 <span class="smartwatch-copy">
                   <strong>Подключите смарт-часы</strong>
-                  <span>Синхронизируйте тренировки и следите за своей активностью в приложении</span>
+                  <span>Синхронизируйте тренировки и&nbsp;следите за&nbsp;своей активностью в&nbsp;приложении</span>
                 </span>
                 <img class="smartwatch-icon" src="./public/assets/45a66.svg" alt="" />
               </button>
             </div>
 
-            <section class="kit-card activity-card">
-              <button class="section-heading" data-route="Активность">
+            <section class="kit-card activity-card" data-component="Card/Activity">
+              <button class="section-heading" data-component="SectionHeading" data-route="Активность">
                 <span>Активность</span><img src="./public/assets/67e77.svg" alt="" />
               </button>
               <button class="workout-card" data-route="Тренировка">
                 <span class="workout-copy">
                   <strong>Персональная тренировка</strong>
                   <span class="workout-meta-group">
-                    <span class="workout-meta"><img src="./public/assets/df515.svg" alt="" />29 октября, 18:00</span>
-                    <span class="workout-meta"><img src="./public/assets/df3ea.svg" alt="" />Фальмонов Сергей</span>
+                    <span class="workout-meta"><span class="kit-icon kit-icon-16-calendar" data-component="Icon16Calendar" aria-hidden="true"><img src="./public/assets/df515.svg" alt="" /></span>29 октября, 18:00</span>
+                    <span class="workout-meta"><span class="kit-icon kit-icon-16-trainer" data-component="Icon16Trainer" aria-hidden="true"><img src="./public/assets/df3ea.svg" alt="" /></span>Фальмонов Сергей</span>
                   </span>
                 </span>
                 <span class="activity-icon" aria-hidden="true">
@@ -73,10 +73,10 @@
                   </span>
                 </span>
               </button>
-              <button class="kit-button primary-button" data-route="Запись на тренировку">Записаться на тренировку</button>
+              <button class="kit-button primary-button" data-component="Button/Primary" data-route="Запись на тренировку">Записаться на тренировку</button>
             </section>
 
-            <button class="workload-card" data-route="Загруженность клуба">
+            <button class="workload-card" data-component="Workload" data-route="Загруженность клуба">
               <span class="workload-copy">
                 <strong>Загруженность клуба</strong>
                 <span>ул. Белинского, д. 124</span>
@@ -84,12 +84,12 @@
               <img src="./public/assets/8685c.svg" alt="" />
             </button>
 
-            <section class="kit-card membership-section">
-              <button class="section-heading" data-route="Мои абонементы">
+            <section class="kit-card membership-section" data-component="Card/MembershipSection">
+              <button class="section-heading" data-component="SectionHeading" data-route="Мои абонементы">
                 <span>Абонемент</span><img src="./public/assets/67e77.svg" alt="" />
               </button>
               <div class="membership-row">
-                <button class="membership-card" data-route="Абонемент">
+                <button class="membership-card" data-component="MembershipCard" data-route="Абонемент">
                   <span class="membership-top">
                     <span class="membership-name">Абонемент конструктор</span>
                     <span class="membership-status">Активен</span>
@@ -102,11 +102,11 @@
                   </span>
                 </button>
                 <div class="quick-actions">
-                  <button class="quick-action" data-route="Пакеты тренировок">
+                  <button class="quick-action" data-component="QuickActionCard" data-route="Пакеты тренировок">
                     <span class="quick-action-top"><span>Купить клипкарты</span><span class="quick-action-icon"><img src="./public/assets/0487c.svg" alt="" /></span></span>
                     <span class="quick-action-caption">Пакеты тренировок по выгодной цене</span>
                   </button>
-                  <button class="quick-action" data-route="Заморозка абонемента">
+                  <button class="quick-action" data-component="QuickActionCard" data-route="Заморозка абонемента">
                     <span class="quick-action-top"><span>Заморозить абонемент</span><span class="quick-action-icon"><img src="./public/assets/04378.svg" alt="" /></span></span>
                     <span class="quick-action-caption">Приостановите абонемент на срок до 30 дней</span>
                   </button>
@@ -117,13 +117,13 @@
         </main>
 
         <nav class="tabbar" aria-label="Основная навигация" data-component="tabbar">
-          <button class="tab active" data-route="Главная" aria-current="page">
+          <button class="tab active" data-component="TabbarItem" data-route="Главная" aria-current="page">
             <img src="./public/assets/c564f.svg" alt="" /><span>Главная</span>
           </button>
-          <button class="tab" data-route="События">
+          <button class="tab" data-component="TabbarItem" data-route="События">
             <img src="./public/assets/f8a2a.svg" alt="" /><span>События</span>
           </button>
-          <button class="tab" data-route="Активность">
+          <button class="tab" data-component="TabbarItem" data-route="Активность">
             <span class="activity-tab-icon" aria-hidden="true">
               <span class="activity-tab-center">
                 <span class="activity-tab-frame">
@@ -136,10 +136,10 @@
               </span>
             </span><span>Активность</span>
           </button>
-          <button class="tab" data-route="Тренеры">
+          <button class="tab" data-component="TabbarItem" data-route="Тренеры">
             <img src="./public/assets/09fd6.svg" alt="" /><span>Тренеры</span>
           </button>
-          <button class="tab" data-route="Профиль">
+          <button class="tab" data-component="TabbarItem" data-route="Профиль">
             <img src="./public/assets/33c06.svg" alt="" /><span>Профиль</span>
           </button>
         </nav>
