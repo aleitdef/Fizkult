@@ -60,7 +60,7 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; -webkit-tap-
 .hero-title-group { display: flex; flex-direction: column; gap: 8px; }
 .hero-title-group h1 { margin: 0; width: 100%; font-size: 28px; line-height: 28px; font-weight: 600; letter-spacing: -.28px; }
 .hero-title-group p { margin: 0; font-size: 14px; line-height: 16px; font-weight: 400; }
-.hero-cta { width: 100%; min-height: 40px; padding: 12px 24px; border-radius: 16px; background: #fff; color: #2f2f2f; font-size: 16px; line-height: 16px; font-weight: 600; }
+.hero-cta { width: 100%; height: 40px; min-height: 40px; padding: 12px 24px; border-radius: 16px; background: #fff; color: #2f2f2f; font-size: 16px; line-height: 16px; font-weight: 600; }
 .hero-pagination { display: flex; gap: 8px; width: 100%; height: 3px; align-items: center; }
 .hero-pagination button { height: 3px; min-width: 0; flex: 1; padding: 0; border-radius: 12px; background: rgba(255,255,255,.3); }
 .hero-pagination button.active { background: #fff; }
@@ -119,11 +119,11 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; -webkit-tap-
 .quick-action-icon img { width: 16px; height: 16px; }
 .quick-action-caption { color: #919191; font-size: 10px; line-height: 12px; }
 
-.tabbar { position: absolute; bottom: 0; left: 0; width: 375px; height: 76px; padding: 8px 16px 32px; background: #fff; display: flex; align-items: center; justify-content: space-between; z-index: 5; }
+.tabbar { position: absolute; bottom: 0; left: 0; width: 375px; height: calc(76px + env(safe-area-inset-bottom)); padding: 8px 16px calc(32px + env(safe-area-inset-bottom)); background: #fff; display: flex; align-items: center; justify-content: space-between; z-index: 5; }
 .tab { width: 60px; height: 36px; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 4px; background: transparent; color: #919191; }
 .tab > img, .activity-tab-icon { width: 20px; height: 20px; object-fit: contain; }
-.tab > img { padding: 2px; }
-.tab[data-route="Главная"] > img { padding: 0; }
+.tab > img { width: 16px; height: 16px; margin: 2px; padding: 0; object-fit: contain; }
+.tab[data-route="Главная"] > img { width: 20px; height: 20px; margin: 0; }
 .tab > span:last-child { font-size: 10px; line-height: 12px; font-weight: 500; white-space: nowrap; }
 .tab.active { color: #e21b14; }
 .tab.active > img { filter: none; }
@@ -145,6 +145,20 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; -webkit-tap-
 button:focus-visible { outline: 2px solid #2f2f2f; outline-offset: 2px; }
 button:active { transform: scale(.99); }
 
-@media (max-width: 375px) { .viewport { display: block; } .app { width: 100vw; height: 100dvh; border-radius: 0; } .hero, .home-content, .tabbar { width: 100vw; } .hero-copy { width: calc(100vw - 32px); } .hero-photo { width: max(731px, 100vw); } .workload-card { width: 100vw; } .kit-card { width: 100vw; } .smartwatch-status, .kit-button { width: 100%; } }
+@media (max-width: 480px) {
+  .viewport { display: block; }
+  .app { width: 100vw; max-width: none; height: 100dvh; border-radius: 0; }
+  .scroll-area { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
+  .hero, .home-content, .tabbar, .workload-card, .kit-card { width: 100%; }
+  .status-bar { width: 100%; }
+  .hero-copy { width: calc(100% - 32px); }
+  .hero-photo { width: max(731px, 100vw); }
+  .smartwatch-status, .kit-button { width: 100%; }
+  .membership-row { gap: 12px; }
+  .quick-actions { width: calc((100% - 12px) / 2); gap: 12px; }
+  .quick-action { width: 100%; padding: 10px; }
+  .quick-action-top { gap: 6px; }
+  .tabbar { padding-bottom: calc(32px + env(safe-area-inset-bottom)); }
+}
 @media (max-height: 812px) and (min-width: 376px) { .viewport { padding: 12px 0; } .app { flex: none; transform: scale(min(1, calc((100dvh - 24px) / 812))); transform-origin: center center; } }
 
